@@ -23,6 +23,8 @@ It includes:
 - documentation and style conventions
 - AI usage guidelines
 - versioning and immutability rules
+- README markup for project cards and pages on the website
+  (`PROJECT_PAGES.md`)
 
 ---
 
