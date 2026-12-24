@@ -1,17 +1,23 @@
 # Patternity — Organizational Context
 
+Revision: 2026-12-24 — adds the engineering track and lists current projects.
+Earlier revisions remain available in the history of this repository.
+
 Patternity is a research-driven organization studying how repeated
 behavior over time becomes a meaningful, verifiable signal in
 interactive systems.
 
-This work spans two tracks:
+This work spans three tracks:
 - **protocol research** — protocol-level systems for behavioral
   consensus and off-chain verification;
 - **applied research** — prototypes and products that study behavioral
-  patterns in real, everyday interactive systems.
+  patterns in real, everyday interactive systems;
+- **engineering** — open-source tools, engines and materials: engineering
+  knowledge for AI agents and tools for running them, engines for
+  interactive interfaces and spaces, and educational guides.
 
-Both tracks share one thesis: behavioral processes, observed over time,
-can be modeled, evaluated, and put to practical use.
+The protocol and applied tracks share one thesis: behavioral processes,
+observed over time, can be modeled, evaluated, and put to practical use.
 
 ---
 
@@ -36,6 +42,7 @@ Patternity works on:
 - behavioral systems
 - applied research prototypes
 - consumer-facing products derived from that research
+- open-source engineering tools, engines and educational materials
 
 Applied prototypes and products may be developed and offered
 commercially. When they are, they are kept in dedicated repositories
@@ -64,6 +71,14 @@ PoG is a consensus protocol for proving the
 
 Its canonical specification is maintained separately.
 
+#### Other specifications
+
+- **GhostSignal** — a protocol for embedding and extracting structured
+  data directly from media streams such as video and audio.
+- **NDK (Named Deterministic Keys)** — a convention for deriving a
+  deterministic 32-byte seed from a master secret and a named context,
+  using SLIP-0021 without modification.
+
 ### Applied track
 
 Applied prototypes study behavioral patterns in real interactive
@@ -75,9 +90,31 @@ and consumer-facing prototypes that learn practical behavioral patterns
 (for example, household consumption patterns from grocery and cooking
 behavior).
 
+Current examples: LiquidAion Neural Observatory and FLY-TRANCE (research
+software built on an authentic FlyWire connectome), and Food Assistant.
+
+### Engineering track
+
+Open-source tools, engines and materials, each in its own repository
+under its own license:
+
+- **EngiScrolls** and **Engineering Scroll Authoring** — certified,
+  reusable engineering knowledge for AI agents, published in its authors'
+  own repositories.
+- **Asterism** — central management for persistent AI development agents
+  running on remote project servers.
+- **MicroMascot** — an engine for occasional SVG visitors in decorative
+  spaces of web interfaces.
+- **ScreenGlow** and **SGLP** — spatial lighting driven by screen colors
+  and game events, and an open, hardware-agnostic protocol for it.
+- **Dash onboarding guide** — a beginner's guide to the Dash ecosystem.
+
 ---
 
 ## Principles
+
+These principles govern the protocol track. Other tracks follow them
+where they apply.
 
 - determinism over heuristics
 - explicit trust boundaries
