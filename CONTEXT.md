@@ -107,7 +107,8 @@ under its own license:
   spaces of web interfaces.
 - **ScreenGlow** and **SGLP** — spatial lighting driven by screen colors
   and game events, and an open, hardware-agnostic protocol for it.
-- **Dash onboarding guide** — a beginner's guide to the Dash ecosystem.
+- **DashABC** (Russian: Азбука Dash) — a beginner's guide to the Dash
+  ecosystem, published at https://dashabc.page/.
 
 ---
 
