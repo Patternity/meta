@@ -103,8 +103,10 @@ under its own license:
   own repositories.
 - **Asterism** — central management for persistent AI development agents
   running on remote project servers.
-- **MicroMascot** — an engine for occasional SVG visitors in decorative
-  spaces of web interfaces.
+- **Ebiks** — tiny interactive characters that live on web pages (one
+  character is an **Ebik**), published at https://ebiks.day/. The runtime
+  behind them is **MicroMascot Engine**, which keeps its name in the
+  `MicroMascot` repository, the npm package and the API.
 - **ScreenGlow** and **SGLP** — spatial lighting driven by screen colors
   and game events, and an open, hardware-agnostic protocol for it.
 - **DashABC** (Russian: Азбука Dash) — a beginner's guide to the Dash
